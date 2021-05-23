@@ -50,6 +50,10 @@ Last line: 17.761
 
 Last line: 23.888
 
+folios 294r - 298r covered
+
+294r -
+
 
 - `iliad23-2020` has *Iliad* 23.1-23.180 and scholia
 - `se2020-alpha` has *Iliad* 23.734-757 and scholia
