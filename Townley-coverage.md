@@ -6,6 +6,10 @@ For comparison only
 
 - `leiden2019-5` has *Iliad* 17.152-17.179
 
-## Book 23
+## Book 23 (lacking ca. 630 lines)
+
+
+Last line: 23.888
+
 
 - `iliad23-2020` 23.1-23.157
