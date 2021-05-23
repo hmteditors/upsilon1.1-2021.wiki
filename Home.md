@@ -28,6 +28,7 @@ Last line: 10.579
 
 - `leiden2019` has *Iliad* 10.435-10.382 and scholia
 - `twins10` has 10.1-10.482 and scholia
+- `leiden2019-2` has *Iliad* 10.483-10.530 and scholia
 - `leiden2019-3` has 10.532-10.579 and scholia
 
 
