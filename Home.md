@@ -52,7 +52,10 @@ Last line: 23.888
 
 folios 294r - 298r covered
 
-294r -
+294r - 314r
+
+
+Lacking 229v-300r, 302v-303r
 
 
 - `iliad23-2020` has *Iliad* 23.1-23.180 and scholia
