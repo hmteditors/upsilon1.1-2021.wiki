@@ -21,7 +21,7 @@ Last line: 9.714
 
 - `twins-alpha` has complete edition
 
-## Book 10
+## Book 10 (COMPLETE DRAFT)
 
 
 Last line: 10.579
