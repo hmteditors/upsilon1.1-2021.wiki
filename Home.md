@@ -12,6 +12,8 @@ Last line: 3.461
 
 Last line: 8.565
 
+Folios 98r - 109r
+
 - `iliad8-2018` has 8.1-8.565 and scholia
 
 
