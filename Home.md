@@ -5,7 +5,7 @@
 Last line: 3.461
 
 
-- https://github.com/hmteditors/iliad3-e3 repo has *Iliad* lines 1-18
+- `iliad3-e3` repo has *Iliad* lines 1-18
 
 
 ## Book 8
