@@ -45,5 +45,6 @@ Last line: 23.888
 
 
 - `iliad23-2020` has *Iliad* 23.1-23.180 and scholia
+- `se2020-alpha` has *Iliad* 23.734-757` and scholia
 - `se2020-gamma` has *Iliad* 23.878-23.897 and some scholia
 
