@@ -36,6 +36,7 @@ Last line: 10.579
 Last line: 17.761
 
 
+- `chs2019-C` has *Iliad* 17.56-17.102 and scholia
 - `leiden2019-4` has *Iliad* 17.151-198 and scholia.  Overlaps with `leiden2019-5`
 - `chs2019-D` has *Iliad* 17.103-17.150 and scholia
 
