@@ -38,4 +38,7 @@ Last line: 17.761
 
 ## Book 23
 
+Last line: 23.888
+
+
 - `iliad23-2020` has *Iliad* 1.180 and scholia
