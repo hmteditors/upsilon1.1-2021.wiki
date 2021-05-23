@@ -8,6 +8,10 @@ Last line: 3.461
 - `iliad3-e3` repo has *Iliad* lines 1-18
 
 
+## Book 4
+
+(bk 6 starts on 79 v)
+
 ## Book 8 (COMPLETE DRAFT)
 
 Last line: 8.565
