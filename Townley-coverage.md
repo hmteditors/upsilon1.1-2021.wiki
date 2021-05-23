@@ -2,7 +2,9 @@ For comparison only
 
 
 
-## Book 17
+## Book 17 (lacking ca. 730 lines)
+
+Last line: 17.761
 
 - `leiden2019-5` has *Iliad* 17.152-17.179
 
