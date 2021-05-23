@@ -45,7 +45,7 @@ Last line: 17.761
 - `chs2019-A` has 17.151-17.174 and scholia; `leiden2019-4` has *Iliad* 17.151-198 and scholia.  Overlaps with `leiden2019-5`
 
 
-## Book 23
+## Book 23 (lacking ca. 550 lines)
 
 Last line: 23.888
 
