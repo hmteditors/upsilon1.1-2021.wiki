@@ -8,3 +8,9 @@
 
 - `twins10` has 10.1-10.482 and scholia
 - `leiden2019-3` has 10.532-10.579 and scholia
+
+
+## Book 17 
+
+
+- `leiden2019-4` has *Iliad* 17.151-198 and scholia
