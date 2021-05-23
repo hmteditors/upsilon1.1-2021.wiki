@@ -2,15 +2,35 @@
 
 ## Book 3
 
+Last line: 3.461
+
+
 - https://github.com/hmteditors/iliad3-e3 repo has *Iliad* lines 1-18
 
+
+## Book 8
+
+Last line: 8.565
+
+## Book 9
+
+Last line: 9.714
+
+
 ## Book 10
+
+
+Last line: 10.579
+
 
 - `twins10` has 10.1-10.482 and scholia
 - `leiden2019-3` has 10.532-10.579 and scholia
 
 
 ## Book 17 
+
+
+Last line: 17.761
 
 
 - `leiden2019-4` has *Iliad* 17.151-198 and scholia
