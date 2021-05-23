@@ -8,17 +8,18 @@ Last line: 3.461
 - `iliad3-e3` repo has *Iliad* lines 1-18
 
 
-## Book 8
+## Book 8 (COMPLETE DRAFT)
 
 Last line: 8.565
 
 - `iliad8-2018` has 8.1-8.565 and scholia
 
 
-## Book 9
+## Book 9 (COMPLETE DRAFT)
 
 Last line: 9.714
 
+- `twins-alpha` has complete edition
 
 ## Book 10
 
