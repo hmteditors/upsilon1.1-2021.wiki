@@ -12,6 +12,9 @@ Last line: 3.461
 
 Last line: 8.565
 
+- `iliad8-2018` has 8.1-8.565 and scholia
+
+
 ## Book 9
 
 Last line: 9.714
