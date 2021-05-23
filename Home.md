@@ -11,6 +11,8 @@ Last line: 3.461
 ## Book 4
 
 
+begins on 50 recto
+
 (bk 5 starts on 60bisv)
 (bk 6 starts on 79 v)
 
