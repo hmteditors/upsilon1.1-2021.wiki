@@ -32,7 +32,7 @@ Last line: 10.579
 - `leiden2019-3` has 10.532-10.579 and scholia
 
 
-## Book 17  (lacks ca. 590 lines)
+## Book 17  (lacking ca. 590 lines)
 
 
 Last line: 17.761
