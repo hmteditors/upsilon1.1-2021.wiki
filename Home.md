@@ -5,7 +5,7 @@
 Last line: 3.461
 
 
-- `iliad3-e3` repo has *Iliad* lines 1-18
+- `iliad3-e3` repo has *Iliad* lines 1-18 (folios 39v-40r)
 
 
 ## Book 4
