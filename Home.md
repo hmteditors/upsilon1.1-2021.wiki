@@ -39,8 +39,7 @@ Last line: 17.761
 - `chs2019-A` has 17.1-17.7 and scholia
 - `chs2019-B` has *Iliad* 17.8-17.31 and scholia
 - `chs2019-C` has *Iliad* 17.56-17.102 and scholia
-- `chs2019-A` has 17.151-17.174 and scholia
-- `leiden2019-4` has *Iliad* 17.151-198 and scholia.  Overlaps with `leiden2019-5`
+- `chs2019-A` has 17.151-17.174 and scholia; `leiden2019-4` has *Iliad* 17.151-198 and scholia.  Overlaps with `leiden2019-5`
 - `chs2019-D` has *Iliad* 17.103-17.150 and scholia
 
 ## Book 23
